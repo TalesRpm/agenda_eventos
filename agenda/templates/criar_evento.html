@@ -1,0 +1,4 @@
+{% extends 'base.html' %}{% block conteudo %}
+<h2>Criar Evento</h2>
+<form method="post">{% csrf_token %}{{form.as_p}}<button>Salvar</button></form>
+{% endblock %}
